@@ -1,0 +1,998 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+ <idinfo>
+  <citation>
+   <citeinfo>
+    <origin>Mann, Adrian G.</origin>
+    <origin>O'Keefe Suttles, Jennifer A.</origin>
+    <origin>Gonneea, Meagan E.</origin>
+    <origin>Brosnahan, Sandra M.</origin>
+    <origin>Brooks, Thomas W.</origin>
+    <origin>Wang, Zhaohui A.</origin>
+    <origin>Ganju, Neil K.</origin>
+    <origin>Kroeger, Kevin D.</origin>
+    <pubdate>2019</pubdate>
+    <title>Time-series of biogeochemical and flow data from a tidal salt-marsh creek, Sage Lot Pond, Waquoit Bay, Massachusetts, 2012-2016 (ver. 2.0, July 2023)</title>
+    <edition>2.0</edition>
+    <geoform>tabular data</geoform>
+    <serinfo>
+     <sername>data release</sername>
+     <issue>DOI:10.5066/P9STIROQ</issue>
+    </serinfo>
+    <pubinfo>
+     <pubplace>Reston, VA</pubplace>
+     <publish>U.S. Geological Survey</publish>
+    </pubinfo>
+    <othercit>Suggested citation: Mann, A.G., O'Keefe Suttles, J.A., Gonneea, M.E., Brosnahan, S.M., Brooks, T.W., Wang, Z.A., Ganju, N.K., and Kroeger, K.D., 2019, Time-series of biogeochemical and flow data from a tidal salt-marsh creek, Sage Lot Pond, Waquoit Bay, Massachusetts, 2012-2016 (ver. 2.0, July 2023): U.S. Geological Survey data release, https://doi.org/10.5066/P9STIROQ.</othercit>
+    <onlink>https://doi.org/10.5066/P9STIROQ</onlink>
+    <onlink>https://www.sciencebase.gov/catalog/item/5cd475e6e4b062989a9e94e8</onlink>
+   </citeinfo>
+  </citation>
+  <descript>
+   <abstract>Extended time-series sensor data were collected between 2012 and 2016 in surface water of a tidal salt-marsh creek on Cape Cod, Massachusetts. The objective of this field study was to measure water chemical characteristics and flows, as part of a study to quantify lateral fluxes of dissolved carbon species between the salt marsh and estuary. Data consist of in-situ measurements including salinity, temperature, pH, dissolved oxygen, redox potential, fluorescent dissolved organic matter, turbidity, chlorophyll and dissolved carbon dioxide (pCO2). Surface water flow, water level and water elevation data were also measured. The data provided in this release represent a compiled data set consisting of multiple sensor deployments between 2012 and 2016.</abstract>
+   <purpose>Continuous sensor data were collected to support estimation of the lateral carbon flux portion of the carbon budget in a salt marsh environment. Carbon flux can be calculated following corrections of flow for ebb bias and for flow that occurs outside of the creek.</purpose>
+   <supplinf>These data are associated with the following Woods Hole Coastal and Marine Science Center field activities:
+
+2012-049-FA ( https://cmgds.marine.usgs.gov/fan_info.php?fan=2012-049-FA )
+&gt;
+2013-037-FA ( https://cmgds.marine.usgs.gov/fan_info.php?fan=2013-037-FA )
+&gt;
+2014-081-FA ( https://cmgds.marine.usgs.gov/fan_info.php?fan=2014-081-FA )
+&gt;
+2015-038-FA ( https://cmgds.marine.usgs.gov/fan_info.php?fan=2015-038-FA)
+&gt;
+2016-015-FA ( https://cmgds.marine.usgs.gov/fan_info.php?fan=2016-015-FA )
+
+Although the data are a result of measurements at an instrument location, the bounding coordinates in the metadata includes the pond and adjacent estuary that are impacted by lateral flow to/from the salt marsh, as measured at the creek mouth. The detailed fix of each instrument location is in the CollectionDates_Table2.csv described below.
+ The data release revision (ver. 2.0, July 2023) was to add the CO2 dataset SLPCreek_CO2 in MATLAB and comma-separated values formats. The location and details of the CO2 sensor were added to the CollectionDates_Table2.csv.</supplinf>
+  </descript>
+  <timeperd>
+   <timeinfo>
+    <rngdates>
+     <begdate>20121106</begdate>
+     <enddate>20161231</enddate>
+    </rngdates>
+   </timeinfo>
+   <current>ground condition</current>
+  </timeperd>
+  <status>
+   <progress>Complete</progress>
+   <update>None planned</update>
+  </status>
+  <spdom>
+   <bounding>
+    <westbc>-70.516300</westbc>
+    <eastbc>-70.506910</eastbc>
+    <northbc>41.556570</northbc>
+    <southbc>41.551500</southbc>
+   </bounding>
+  </spdom>
+  <keywords>
+   <theme>
+    <themekt>ISO 19115 Topic Category</themekt>
+    <themekey>inlandWaters</themekey>
+    <themekey>oceans</themekey>
+   </theme>
+   <theme>
+    <themekt>USGS Metadata Identifier</themekt>
+    <themekey>USGS:5cd475e6e4b062989a9e94e8</themekey>
+   </theme>
+   <theme>
+    <themekt>USGS Thesaurus</themekt>
+    <themekey>water chemistry</themekey>
+    <themekey>surface-water level</themekey>
+    <themekey>water quality</themekey>
+    <themekey>salinity</themekey>
+    <themekey>acoustic doppler current profiling</themekey>
+    <themekey>water properties</themekey>
+    <themekey>water temperature</themekey>
+    <themekey>turbidity</themekey>
+	<themekey>dissolved gases</themekey>
+	<themekey>carbon flux</themekey>
+    <themekey>wetland ecosystems</themekey>
+    <themekey>biochemistry</themekey>
+    <themekey>time series datasets</themekey>
+   </theme>
+   <theme>
+    <themekt>National Agricultural Library Thesaurus</themekt>
+    <themekey>salt marshes</themekey>
+    <themekey>chlorophyll</themekey>
+    <themekey>dissolved organic matter</themekey>
+	<themekey>dissolved carbon dioxide</themekey>
+   </theme>
+   <theme>
+    <themekt>None</themekt>
+    <themekey>low and intermediate salt marsh</themekey>
+    <themekey>Coastal and Marine Hazards and Resources Program</themekey>
+    <themekey>CMHRP</themekey>
+    <themekey>Woods Hole Coastal and Marine Science Center</themekey>
+    <themekey>WHCMSC</themekey>
+   </theme>
+   <place>
+    <placekt>Geographic Names Information System</placekt>
+    <placekey>Cape Cod</placekey>
+    <placekey>Commonwealth of Massachusetts</placekey>
+    <placekey>Waquoit Bay</placekey>
+    <placekey>Sage Lot Pond</placekey>
+    <placekey>Barnstable County</placekey>
+    <placekey>Falmouth</placekey>
+   </place>
+  </keywords>
+  <accconst>none</accconst>
+  <useconst>none</useconst>
+  <ptcontac>
+   <cntinfo>
+    <cntperp>
+     <cntper>Adrian G Mann</cntper>
+     <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+    </cntperp>
+    <cntpos>Physical Scientist</cntpos>
+    <cntaddr>
+     <addrtype>mailing and physical</addrtype>
+     <address>384 Woods Hole Road</address>
+     <city>Woods Hole</city>
+     <state>MA</state>
+     <postal>02543</postal>
+     <country>U.S.</country>
+    </cntaddr>
+    <cntvoice>508-548-8700 x2316</cntvoice>
+    <cntemail>amann@usgs.gov</cntemail>
+   </cntinfo>
+  </ptcontac>
+  <browse>
+   <browsen>https://www.sciencebase.gov/catalog/file/get/5cd475e6e4b062989a9e94e8?name=SLPCreek_browse_graphic.jpg</browsen>
+   <browsed>Aerial photo of the study site, taken by Jim Rassman. The red box indicates the location of the instrument deployments.</browsed>
+   <browset>JPEG</browset>
+  </browse>
+ </idinfo>
+ <dataqual>
+  <attracc>
+   <attraccr>Drift and fouling of each sensor on the YSI EXO2 sonde were evaluated after each field deployment. Correction factors based on fouling and drift were calculated and applied according to Wagner and others, 2006. Fouling was determined as the difference between a sensor reading in solution prior to cleaning and after cleaning. Calibration drift was determined as the difference between the prepared value of a calibration solution and cleaned sensor reading in calibration solution.  If the absolute value of the sum of the fouling and drift are beyond a predetermined acceptable amount of fouling (Table 1, Wagner and others, 2006), then a correction factor (calculated from these fouling and drift assessments) would be applied to the data. If the data required a correction factor beyond an acceptable threshold (Table 1), the data were removed from the dataset. Fouling was determined in three different ways during the 2012-2016 field seasons: field comparison of dirty deployed EXO and clean replacement EXO; laboratory comparison of sensor data in a bucket of field water prior to and after cleaning; laboratory comparison of sensor data in known standards prior to and after cleaning. Bucket tests were not ideal for all parameters; for some parameters the concentration in the bucket was near to the detection limit of the sensor (for example turbidity and total algae). Field comparison was not available for all deployments (due to battery failure of deployed sondes). Comparison in standards was most consistently assessed. Calibration drift was assessed on cleaned sensors post deployment. After the fouling evaluation was complete, sensors were cleaned and placed in clean standards. Readings were noted and sensors were recalibrated, if necessary, prior to next deployment. Data from optical sensors not included in Wagner and others, 2006 (fluorescent dissolved organic matter (fDOM) and chlorophyll) were corrected using the same criteria as turbidity.   
+
+Water flow and water depth data were measured by a SonTek IQ-Plus Acoustic Doppler current profiler (ADCP), using SonTek IQ Firmware version 1.10. The minimum operating depth of the IQ-plus is 0.08 meters, and maximum is 5.0 meters. Water level accuracy was 0.1% of measured depth or +-0.003 meters, whichever was greater. Pressure sensor accuracy was 0.1% of full scale, and sensor range was 10 meters. Velocity accuracy was +-1% of measured velocity, or +-0.5 centimeters per second. Data were evaluated between deployments, based on the signal to noise ratio. Data with a signal to noise ratio below 4 were omitted, as the velocity signal may become compromised. Depth values less than 0.01 meters were also removed because they were determined to be below detection.  
+
+Dissolved CO2 was measured by a Pro-Oceanus Mini CO2 sensor. Dissolved CO2 accuracy was ±2% of the max range, and resolution was 0.1% of the max range. Accuracy of Total Dissolved Gas Pressure was ±1%. The measurement range of CO2 was 0-10,000 ppm. Note: the temperature sensor of the Pro-Oceanus Mini CO2 sensor is housed inside of the sensor housing. Therefore, the temperature readings are higher than the surrounding water temperature. The CO2 in uatm is reliable to 3 decimal places. 
+
+Citation used: 
+Wagner, R.J., Boulger, R.W., Jr., Oblinger, C.J., and Smith, B.A., 2006, Guidelines and standard procedures for continuous water-quality monitors—Station operation, record computation, and data reporting: U.S. Geological Survey Techniques and Methods 1-D3, 51 p.</attraccr>
+  </attracc>
+  <logic>Water chemical data were primarily measured with a YSI EXO2 sonde (s/n 12J102016) between 2012 and 2016. Between 2012 and 2014, alternate sondes (YSI 600XLM, Wetlabs ECO triplet) were occasionally deployed simultaneously as a comparison test or if we suspected a problem with EXO2 sensor performance. These instruments were maintained with the same protocol as the EXO2 sonde. Data from the YSI 600XLM and Wetlabs were only substituted if EXO data was not acceptable. Throughout the 2015 field season, two EXO2 sondes (s/n 12J102016 and s/n 12J101654) were used interchangeably at this location. Water level data were also collected between 2012 and 2016, while CO2 data were only collected from 2014 to 2016. Details of data collection dates and instrument type used are included in CollectionDates_Table2.csv.</logic>
+  <complete>Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold (in the case of the EXO2 sensors), or the signal to noise ratio fell outside of the acceptable threshold (in the case of the SonTek IQ ADCP) as described in the Attribute Accuracy Report. Data that were logged with the Pro-Oceeanus CO2 sensor while the sensor was out of the water, during sensor warm-up periods at the beginning of deployments, or during maintenance were excluded.</complete>
+  <posacc>
+   <horizpa>
+    <horizpar>Latitude and Longitude were measured with a handheld Garmin 76Cx GPSmap unit in the field at time of collection. The GPS unit indicated accuracy was within 3 meters. No formal positional accuracy tests were conducted.</horizpar>
+   </horizpa>
+   <vertacc>
+    <vertaccr>Prior to September 2015, elevation of the water level sensor was obtained using rod and optical level survey. Elevation measurements were relative to a vertical control point referenced to the North American Vertical Datum of 1988 (NAVD88) based on long-term GPS base station occupations using a Trimble receiver with accuracy within 3 centimeters. Error associated with readings relative to the vertical control point was less than 1 centimeter. After September 2015, elevation of the water level sensor was measured with a Trimble Real-Time Kinematic (RTK) GPS. Accuracy was 2-3 cm according to instrument corrections. No formal positional accuracy tests were conducted.</vertaccr>
+   </vertacc>
+  </posacc>
+  <lineage>
+   <procstep>
+    <procdesc>A YSI EXO2 multiparameter sonde was deployed on a semi-continuous basis between November 1, 2012 and December 31, 2016 near the mouth of a tidal creek which flows into Sage Lot Pond, located within Waquoit Bay National Estuarine Research Reserve in Mashpee, Massachusetts. Latitude and Longitude were measured with a handheld Garmin 76Cx GPSmap unit in the field at time of collection. The EXO2 sonde was instrumented with sensors to measure and record ambient water temperature, specific conductivity, dissolved oxygen, turbidity, fluorescent Dissolved Organic Matter (fDOM), pH, Oxidation Reduction Potential (ORP), Total Algae (chlorophyll and blue green algae-Phycoerythrin), and pressure at regular intervals during deployment periods. Sample intervals were set for either 2 minutes or 8 minutes in 2012-2014, and 5 minutes thereafter. Proprietary KorEXO software was used to calibrate sensors and download data. Salinity in practical salinity units (psu) was calculated from conductivity and temperature within the software. Turbidity was also converted from formazin nephelometric units (FNU) to nephelometric turbidity units (NTU) within the software. 
+
+An automatic wiper was set to wipe the sensor faces every 20 minutes to prevent fouling. Each sensor was wrapped with anti-fouling copper tape; a copper anti-fouling guard cup was also placed around the sensors. The sonde was mounted vertically in a fixed position on a mounting plate which was attached to a post that had been driven into the bottom of the creek. The sonde was positioned so that the height of the sensor face was approximately 40 cm from the bottom of the creek. Sensor height above the sediment was measured at the start and end of each deployment with a meter stick.  After a period of time (typically 2-3 weeks), the deployed sensor was removed from the creek and brought back to the lab for a post-deployment check, data downloading and sensor cleaning. 
+
+Between 2012 and 2014, alternate sensors were occasionally deployed simultaneously alongside the EXO2 as a comparison test or if we suspected a problem with EXO2 sensor performance. These instruments included a YSI 600XLM, and a Wetlabs ECO triplet. These instruments were maintained with the same protocol as the EXO2 sonde. This process step took place from 2012 to 2016.</procdesc>
+    <procdate>2016</procdate>
+    <proccont>
+     <cntinfo>
+      <cntperp>
+       <cntper>Jennifer O'Keefe Suttles</cntper>
+       <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+      </cntperp>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02543</postal>
+       <country>US</country>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2385</cntvoice>
+      <cntemail>jokeefesuttles@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>A Sontek IQ-Plus acoustic Doppler current profiler (ADCP) was deployed in the channel of a tidal creek which flows into Sage Lot Pond, located within Waquoit Bay National Estuarine Research Reserve in Mashpee, Massachusetts. The ADCP was co-deployed with the water quality sonde. Data included in this report are water elevation in meters (calculated from water level) and flow data in cubic meters per second collected every 15 minutes, almost consecutively, between November 1, 2012 to December 31, 2016. 
+
+The ADCP was mounted on a solid platform secured into the creek bottom; it was positioned in the center of the channel at least 3 m distance from other sensors or structures in the creek. Precise elevation measurements of the instrument itself were measured using Real-Time Kinetic GPS (RTK) once per season, or if the instrument was re-positioned. These elevations are included in Table 2. However, prior to July 11, 2014 the elevation of the ADCP instrument was not directly measured using RTK and water level was calculated using the measured elevation of the EXO2 instrument and the mean difference in overlapping depth data from both instruments. The channel geometry of the creek was measured using a measuring stick and a level line across the channel for reference, and entered into the IQ SensorNet instrument software to calculate discharge area. The channel geometry was re-measured each time the instrument was re-positioned or removed from the creek for servicing. Debris and fouling on the surface of the instrument were periodically cleaned with a mop. Data from the instrument were downloaded in the field onto a laptop during regular field checks, and was further processed in the lab. This process step took place from 2012 to 2016.</procdesc>
+    <procdate>2016</procdate>
+    <proccont>
+     <cntinfo>
+      <cntperp>
+       <cntper>Sandra Brosnahan</cntper>
+       <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+      </cntperp>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02543</postal>
+       <country>US</country>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2265</cntvoice>
+      <cntemail>sbrosnahan@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>A high-frequency CO2 sensor (Pro-Oceanus Mini CO2) was deployed in the creek adjacent to the YSI EXO2 instrument from 2014 to 2016 to measure dissolved CO2 (pCO2) in the surface water. The pCO2 data were recorded every 2 seconds in 2014 and 2015, and every 30 minutes in 2016. The sensor was calibrated annually by the manufacturer, Pro-Oceanus. During deployment, the sensor was checked monthly to change the battery and clean the instrument. Details of data collection dates and instrument type used are included in CollectionDates_Table2.csv. This process step took place from 2014 to 2016 and the process date indicates the most recent. However, the data were newly added as part of version 2.0 in 2023.</procdesc>
+    <procdate>2016</procdate>
+    <proccont>
+     <cntinfo>
+      <cntperp>
+       <cntper>Adrian Mann</cntper>
+       <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+      </cntperp>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02543</postal>
+       <country>US</country>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2316</cntvoice>
+      <cntemail>amann@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>Raw data files from the EXO2 were downloaded in the field or in the lab after each deployment and backed up onto a hard drive as well as to a Woods Hole Coastal and Marine Science Center (WHCMSC) network server. Each deployment file was then exported into MATLAB(version 2014a) for further evaluation and processing. Initially, excess pre- and post- deployment data were removed (i.e. data collected when the sonde was not deployed in the creek). Corrections to data, due to sensor fouling and drift (assessed during calibration checks between deployments), were then applied as appropriate, and any remaining data that were out of sensor range were omitted. Data collected from additional sensors that were periodically deployed concurrently with the EXO2 Sonde were also corrected for drift and fouling, and were merged with the EXO data only if the EXO data was not acceptable. Turbidity, fDOM, Chlorophyll and Blue-Green Algae (BGA) data were further screened using a “despike” MATLAB script which filtered the data when a jump in values exceeded a threshold of 20 units (well beyond the expected range of values between sample points), and removed spikes that were greater than 50% from a 5 point median filter of the signal. This process step took place from 2012 to 2016.</procdesc>
+    <procdate>2016</procdate>
+    <proccont>
+     <cntinfo>
+      <cntperp>
+       <cntper>Jennifer O'Keefe Suttles</cntper>
+       <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+      </cntperp>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02543</postal>
+       <country>US</country>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2385</cntvoice>
+      <cntemail>jokeefesuttles@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>Raw data files from the SonTek IQ-Plus ADCP were downloaded in the field or every 3-4 weeks. Data were visually evaluated with the IQ software in the field before continuing with data collection. Raw data were brought back to the lab and backed-up onto a hard drive as well as to a WHCMSC network server. Each deployment file was then imported into MATLAB (version 2014a) for further evaluation and processing. Data were evaluated between deployments based on a predetermined acceptable ratio of signal to noise. Data with an SNR ratio that fell outside of this threshold (acceptable SNR threshold ranged from 4 to 70; per recommendation by SonTek technical support) were removed. Depth values less than 0.01 m were also removed. Data that were deemed erroneous from a known disturbance in the creek, large storm or ice cover were omitted as appropriate. This process step took place from 2012 to 2016.</procdesc>
+    <procdate>2016</procdate>
+    <proccont>
+     <cntinfo>
+      <cntperp>
+       <cntper>Sandra Brosnahan</cntper>
+       <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+      </cntperp>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02543</postal>
+       <country>US</country>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2265</cntvoice>
+      <cntemail>sbrosnahan@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>After corrected for drift and fouling, fDOM data were also corrected for temperature, turbidity and inner filter effect, based on the procedures followed by Downing and others, 2012. Correction equations were based on an in-house laboratory experiment on October 5, 2017 using water collected from the Sage Lot Pond study site. Because turbidity values in the lab experiment did not exceed 220 NTU, a constant correction value, equivalent to turbidity value 220 NTU (0.2144 Quinine Sulfate Equivalent (QSU)), was used for any samples with turbidity values above 220 NTU. Otherwise, the exponential correction factor was applied. Turbidity values exceeding 500 NTU, remaining after data were corrected, were omitted as it was determined that these were unreliable values for this study site. 
+
+Citation: Downing, B.D., Pellerin, B.A., Bergamaschi, B.A., Saraceno, J.F., and Kraus, T.E.C., 2012, Seeing the light: The effects of particles, dissolved materials, and temperature on in situ measurements of DOM fluorescence in rivers and streams: Limnology and Oceanography-Methods, v. 10, p. 767-775, https://aslopubs.onlinelibrary.wiley.com/doi/pdf/10.4319/lom.2012.10.767.</procdesc>
+    <procdate>20170710</procdate>
+    <proccont>
+     <cntinfo>
+      <cntperp>
+       <cntper>Jennifer O'Keefe Suttles</cntper>
+       <cntorg>Woods Hole Coastal &amp; Marine Science Center</cntorg>
+      </cntperp>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02536</postal>
+       <country>US</country>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2385</cntvoice>
+      <cntemail>jokeefesuttles@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>Finally, all corrected chemical and flow data were adjusted and interpolated onto the same time stamp at a regular 5-minute sample interval using MATLAB (version 2014a). The xlswrite function was used to write the data out as a comma-separated values file.</procdesc>
+    <procdate>2019</procdate>
+    <proccont>
+     <cntinfo>
+      <cntperp>
+       <cntper>Adrian Mann</cntper>
+       <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+      </cntperp>
+      <cntpos>Physical Scientist</cntpos>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02543</postal>
+       <country>US</country>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2236</cntvoice>
+      <cntemail>amann@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>Excel (version 2013) was used to create separate tables which document additional information associated with these data. Table 1 (EXO_QAQC_Table1.csv) documents the correction criteria and maximum allowable limits for data corrections. Table 2 (Collection Dates_Table2.csv) documents the data collection date ranges, instrument type and instrument horizontal and vertical positional information. These tables were then exported as Comma-separated values files using "save as". These tables are described in the entity and attribute section.</procdesc>
+    <procdate>2019</procdate>
+    <proccont>
+     <cntinfo>
+      <cntperp>
+       <cntper>Adrian Mann</cntper>
+       <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+      </cntperp>
+      <cntpos>Physical Scientist</cntpos>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02543</postal>
+       <country>US</country>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2236</cntvoice>
+      <cntemail>amann@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>Added keywords section with USGS persistent identifier as theme keyword.</procdesc>
+    <procdate>20200806</procdate>
+    <proccont>
+     <cntinfo>
+      <cntorgp>
+       <cntorg>U.S. Geological Survey</cntorg>
+       <cntper>VeeAnn A. Cross</cntper>
+      </cntorgp>
+      <cntpos>Marine Geologist</cntpos>
+      <cntaddr>
+       <addrtype>mailing and physical</addrtype>
+       <address>384 Woods Hole Road</address>
+       <city>Woods Hole</city>
+       <state>MA</state>
+       <postal>02543-1598</postal>
+      </cntaddr>
+      <cntvoice>508-548-8700 x2251</cntvoice>
+      <cntfax>508-457-2310</cntfax>
+      <cntemail>vatnipp@usgs.gov</cntemail>
+     </cntinfo>
+    </proccont>
+   </procstep>
+   <procstep>
+    <procdesc>Raw data files from the Pro-Oceanus Mini CO2 sensor were downloaded in the field every 3-4 weeks between July 2014 and December 2016. Raw data were backed-up onto a hard drive as well as to a WHCMSC network server. Each deployment file was then imported into MATLAB (version 2014a) for further evaluation and processing. Data that were logged while the sensor was out of the water, during sensor warm-up periods at the beginning of deployments, or during maintenance were excluded. Sensor pressure, temperature and CO2 readings that were unstable or fell outside of physical bounds were also excluded. Deployment files were appended in MATLAB by year, and then appended into a single MATLAB file. The "writetable" function in MATLAB was used to write the data out as a comma-separated values file. Due to the large size of the data file, 9604819 rows of data, the data are also provided in MATLAB format. This process step took place from 2014 to 2016. The final combining of the individual files and cleanup was completed and prepared for release in 2023.</procdesc>
+    <procdate>2023</procdate>
+   </procstep>
+  </lineage>
+ </dataqual>
+ <spdoinfo>
+  <direct>Point</direct>
+ </spdoinfo>
+ <spref>
+  <horizsys>
+   <geograph>
+    <latres>1.0E-5</latres>
+    <longres>1.0E-5</longres>
+    <geogunit>Decimal degrees</geogunit>
+   </geograph>
+   <geodetic>
+    <horizdn>North American Datum of 1983</horizdn>
+    <ellips>Geodetic Reference System 80</ellips>
+    <semiaxis>6378137.0</semiaxis>
+    <denflat>298.257222101</denflat>
+   </geodetic>
+  </horizsys>
+  <vertdef>
+   <altsys>
+    <altdatum>North American Vertical Datum of 1988</altdatum>
+    <altres>1.0</altres>
+    <altunits>centimeters</altunits>
+    <altenc>Explicit elevation coordinate included with horizontal coordinates</altenc>
+   </altsys>
+  </vertdef>
+ </spref>
+ <eainfo>
+  <detailed>
+   <enttyp>
+    <enttypl>SLPCreekSensorData</enttypl>
+    <enttypd>Continuous water-quality, water elevation and flow data measured in a marsh creek draining into Sage Lot Pond, Waquoit Bay, MA between 2012-2016</enttypd>
+    <enttypds>Adrian Mann</enttypds>
+   </enttyp>
+   <attr>
+    <attrlabl>Collection_Date</attrlabl>
+    <attrdef>A numeric identifier of the date the measurement was collected in the format of mm/dd/yyyy.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>11/01/2012</rdommin>
+      <rdommax>12/31/2016</rdommax>
+      <attrunit>MM/DD/YYYY</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Collection_Time_UTC</attrlabl>
+    <attrdef>Time of collection in UTC (HH:MM)</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>0:00</rdommin>
+      <rdommax>24:00</rdommax>
+      <attrunit>HH:MM</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>WaterTemp_C</attrlabl>
+    <attrdef>Surface water temperature in degrees Celsius, measured by a Conductivity/Temperature sensor (measurement range -5 to 50 degrees Celsius) on a YSI EXO2 multiparameter sonde. Blank values indicate that no data were collected.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>-3.040</rdommin>
+      <rdommax>33.417</rdommax>
+      <attrunit>Degrees Celsius</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Salinity_psu</attrlabl>
+    <attrdef>Surface water salinity in psu, measured by a Conductivity/Temperature sensor on a YSI EXO2 multiparameter sonde and calculated from Conductivity and Temperature using algorithms found in Standard Methods for the Examination of Water and Wastewater (17th ed), American Public Health Association, Washington, D.C, 1989.  The use of the Practical Salinity Scale results in values that are unitless, since the measurements are carried out in reference to the conductivity of standard seawater at 15 deg C. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>0.130</rdommin>
+      <rdommax>32.888</rdommax>
+      <attrunit>psu</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>pH</attrlabl>
+    <attrdef>Measurement of surface-water pH using a pH/ORP sensor (pH measurement range of 0-14 pH units) on a YSI EXO2 multiparameter sonde. pH measures the acidity or alkalinity of water, with a pH of 7 being neutral. A pH of 0 is most acidic and 14 most basic. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>6.233</rdommin>
+      <rdommax>8.785</rdommax>
+      <attrunit>pH units</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>ORP_mV</attrlabl>
+    <attrdef>Measurement of surface-water oxidation-reducing potential in millivolts using a pH/ORP sensor (ORP measurement range of -999 to 999 mV) on a YSI EXO2 multiparameter sonde. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>-237.473</rdommin>
+      <rdommax>374.217</rdommax>
+      <attrunit>millivolts</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>DOsat_perc</attrlabl>
+    <attrdef>Surface water measurement of dissolved oxygen in percent saturation using an optical dissolved oxygen sensor (measurement range of 0-500% air saturation) on a YSI EXO2 multiparameter sonde. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>0.101</rdommin>
+      <rdommax>295.400</rdommax>
+      <attrunit>percent air saturation</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>DO_mgL</attrlabl>
+    <attrdef>Surface water measurement of dissolved oxygen in milligrams per liter using an optical dissolved oxygen sensor (measurement range of 0-50 mg/L) on a YSI EXO2 multiparameter sonde. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>0.030</rdommin>
+      <rdommax>20.898</rdommax>
+      <attrunit>milligrams per liter (mg/L)</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Turbidity_NTU</attrlabl>
+    <attrdef>Surface water measurement of turbidity in NTU using an optical turbidity sensor (measurement range of 0-999 FNU) on a YSI EXO2 multiparameter sonde.  Turbidity is measured in accordance with ASTM D7315-07a “Test Method for Determination of Turbidity Above 1 Turbidity Unit (TU) in Static Mode.” This method calls for this sensor type to report values in formazin nephelometric units (FNU), which is the default calibration unit for the EXO sensor. Turbidity units were converted in the software to nephelometric turbidity units (NTU), which is more commonly used in this application. Blank values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>0.001</rdommin>
+      <rdommax>438.660</rdommax>
+      <attrunit>nephelometric turbidity units (NTU)</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>FDOM_QSU</attrlabl>
+    <attrdef>Surface water measurement of fluorescent dissolved organic matter (fDOM) in parts per billion (ppb) of Quinine Sulfate Equivalent (QSU), corrected for temperature, turbidity and inner filter effects, using an optical fDOM sensor (measurement range of 0-300 ppb QSU) on a YSI EXO2 multiparameter sonde. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>0.011</rdommin>
+      <rdommax>110.075</rdommax>
+      <attrunit>parts per billion of Quinine Sulfate Units (QSU)</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Chl_ugL</attrlabl>
+    <attrdef>Surface water measurement of chlorophyll in micrograms per liter (ug/L) using an optical Total Algae-phycoerythrin sensor (measurement range 0-400 ug/L) on a YSI EXO2 multiparameter sonde. The Total Algae sensor uses a blue-emitting LED that excites the chlorophyll a (chl) molecule and generates results in Relative fluorescence units (RFU) or ug/L of pigment. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>0.010</rdommin>
+      <rdommax>190.184</rdommax>
+      <attrunit>micrograms per liter (ug/L)</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>BGA_ugL</attrlabl>
+    <attrdef>Surface water measurement of Blue-Green Algae (BGA) in micrograms per liter using an optical Total Algae-phycoerythrin (TAL-PE) sensor (measurement range of BGA-PE 0-280 ug/L) on a YSI EXO2 multiparameter sonde. The TAL-PE sensor uses a slightly blue excitation beam that excites the phycoerythrin (PE) accessory pigment. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error due to sensor drift and fouling exceeded the correction threshold as described in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>0.064</rdommin>
+      <rdommax>268.148</rdommax>
+      <attrunit>micrograms per liter (ug/L)</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Water_Elevation_m</attrlabl>
+    <attrdef>Elevation of the creek surface in meters, adjusted to NAVD88 elevations. Water depth was measured by a Sontek IQ-Plus acoustic doppler current profiler mounted to the bottom of the creek. Water level is determined primarily by using a vertical beam, though an integrated pressure sensor acts as a secondary measurement. The elevation at the top of the instrument surface was measured using real-time kinetic (RTK) GPS. These data are included in Table 2. Water elevation was calculated using the water depth relative to the elevation of the surface of the instrument. The elevation of the ADCP instrument was not directly measured using RTK until January 2015. Prior to that, water level was calculated using the measured elevation of the EXO2 instrument and the mean difference in overlapping depth data from both instruments. Missing values indicate that either no measurement was made, or the data were omitted because it was determined that error exceeded the thresholds outlined in the attribute accuracy report.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>-0.532</rdommin>
+      <rdommax>0.783</rdommax>
+      <attrunit>meters</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Flow_m3s</attrlabl>
+    <attrdef>Creek surface water discharge in cubic meters per second (m3/s) measured with a Sontek IQ-Plus acoustic doppler current profiler mounted to the bottom of the creek.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>-0.836</rdommin>
+      <rdommax>0.778</rdommax>
+      <attrunit>cubic meters per second</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+  </detailed>
+  <detailed>
+   <enttyp>
+    <enttypl>EXO_QAQC_Table1</enttypl>
+    <enttypd>Correction criteria and maximum allowable limits for data corrections</enttypd>
+    <enttypds>Wagner and others, 2006</enttypds>
+   </enttyp>
+   <attr>
+    <attrlabl>Parameter</attrlabl>
+    <attrdef>The name of the chemical parameter being measured</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <edom>
+      <edomv>Temperature</edomv>
+      <edomvd>Water temperature in degrees C</edomvd>
+      <edomvds>Producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>Conductivity</edomv>
+      <edomvd>Water conductivity in microsiemens per centimeter</edomvd>
+      <edomvds>Producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>pH</edomv>
+      <edomvd>Measurement of surface-water pH using a pH/ORP sensor</edomvd>
+      <edomvds>producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>Dissolved Oxygen</edomv>
+      <edomvd>Dissolved oxygen level in water in milligrams per liter or percent air saturation measured with an optical dissolved oxygen sensor</edomvd>
+      <edomvds>Producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>Turbidity</edomv>
+      <edomvd>Turbidity in surface water in nephelometric turbidity units NTU measured with an optical turbidity sensor.</edomvd>
+      <edomvds>Producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>fDOM</edomv>
+      <edomvd>Surface water measurement of fluorescent dissolved organic matter (fDOM) in parts per billion of Quinine Sulfate Equivalent (QSU) using an optical fDOM sensor</edomvd>
+      <edomvds>Producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>Chlorophyll</edomv>
+      <edomvd>Surface water measurement of chlorophyll in micrograms per liter using an optical Total Algae-phycoerythrin sensor</edomvd>
+      <edomvds>Producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Data Correction Criteria</attrlabl>
+    <attrdef>A numeric range of error (in units of measurement or percentage) in sensor readings due to fouling and/or drift beyond which a correction was applied</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <udom>The acceptable range of error for each sensor, according to Wagner and others, 2006. If the absolute value of drift plus fouling of each sensor parameter exceeded this range, a correction factor was applied to the data.</udom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Maximum allowable limit</attrlabl>
+    <attrdef>The maximum numerical limit of correction (in units of measurement or percentage of measured value) due to fouling and drift.</attrdef>
+    <attrdefs>Producer defined</attrdefs>
+    <attrdomv>
+     <udom>The maximum numerical limit of correction (in units of measurement or percentage of measured value) due to fouling and drift allowable for applying a correction factor, according to Wagner and others, 2006. If error due to fouling and/or drift exceeded this limit, data were removed from the dataset.</udom>
+    </attrdomv>
+   </attr>
+  </detailed>
+  <detailed>
+   <enttyp>
+    <enttypl>CollectionDates_Table2</enttypl>
+    <enttypd>Data collection date ranges, instrument type and instrument horizontal and vertical positional information</enttypd>
+    <enttypds>producer-defined</enttypds>
+   </enttyp>
+   <attr>
+    <attrlabl>Instrument Type</attrlabl>
+    <attrdef>The type of instrument used to collect data</attrdef>
+    <attrdefs>producer-defined</attrdefs>
+    <attrdomv>
+     <edom>
+      <edomv>1</edomv>
+      <edomvd>SonTek IQ-Plus Acoustic Doppler Current Profiler</edomvd>
+      <edomvds>producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>2</edomv>
+      <edomvd>Wetlabs ECO Triplet-w optical sensor</edomvd>
+      <edomvds>producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>3</edomv>
+      <edomvd>YSI 600 XLM multi-parameter sonde</edomvd>
+      <edomvds>producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>4</edomv>
+      <edomvd>YSI EXO2 multiparameter sonde; Serial number ending in 2016</edomvd>
+      <edomvds>producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <edom>
+      <edomv>5</edomv>
+      <edomvd>YSI EXO2 multiparameter sonde; Serial number ending in 1654</edomvd>
+      <edomvds>producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+	<attrdomv>
+	 <edom>
+      <edomv>6</edomv>
+      <edomvd>Pro-Oceanus Mini CO2 sensor</edomvd>
+      <edomvds>producer-defined</edomvds>
+     </edom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Data Collection Start Date</attrlabl>
+    <attrdef>The date in mm/dd/yyyy of the start of data collection</attrdef>
+    <attrdefs>producer-defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>11/06/2012</rdommin>
+      <rdommax>12/31/2016</rdommax>
+      <attrunit>mm/dd/yyyy</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Data Collection End Date</attrlabl>
+    <attrdef>The date in mm/dd/yyyy of the end of data collection</attrdef>
+    <attrdefs>producer-defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>11/9/2012</rdommin>
+      <rdommax>12/31/2016</rdommax>
+      <attrunit>mm/dd/yyyy</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Parameter measured</attrlabl>
+    <attrdef>The type of data collected</attrdef>
+    <attrdefs>producer-defined</attrdefs>
+    <attrdomv>
+     <udom>Refer to the Attributes section of the Entity "SLPCreekSenorData" for descriptions of measured parameters</udom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Latitude_Decimal Degrees</attrlabl>
+    <attrdef>The latitudinal of the sensor position in decimal degrees</attrdef>
+    <attrdefs>producer-defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>41.55460</rdommin>
+      <rdommax>41.55465</rdommax>
+      <attrunit>decimal degrees</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Longitude_Decimal Degrees</attrlabl>
+    <attrdef>The longitudinal position of the sensor position in decimal degrees with negative values indicating the western hemisphere</attrdef>
+    <attrdefs>producer-defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>-70.50710</rdommin>
+      <rdommax>-70.50713</rdommax>
+      <attrunit>producer-defined</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>Elevation_meters</attrlabl>
+    <attrdef>Elevation in meters relative to a vertical control point referenced to the North American Vertical Datum of 1988 (NAVD88). A value of NA indicates data not available.</attrdef>
+    <attrdefs>producer-defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>-0.7838</rdommin>
+      <rdommax>-0.5640</rdommax>
+      <attrunit>meters</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+  </detailed>
+  <detailed>
+   <enttyp>
+    <enttypl>SLPCreek_CO2.csv</enttypl>
+    <enttypd>Continuous dissolved CO2, water temperature and pressure measured in a marsh creek draining into Sage Lot Pond, Waquoit Bay, MA between 2014-2016. Contains 9604819 data records. Also available in MATLAB format (SLPCreek_CO2.mat)</enttypd>
+    <enttypds>Producer Defined</enttypds>
+   </enttyp>
+   <attr>
+    <attrlabl>dn</attrlabl>
+    <attrdef>A MATLAB serial date number representing the whole and fractional number of days from a fixed, preset date (January 0, 0000) in the proleptic ISO calendar</attrdef>
+    <attrdefs>Producer Defined</attrdefs>
+    <attrdomv>
+     <rdom>
+      <rdommin>735798.46181713</rdommin>
+      <rdommax>736677.602928241</rdommax>
+      <attrunit>MATLAB serial date number</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>date_time</attrlabl>
+    <attrdef>Date and Time of collection in UTC (mm/dd/yyyy HH:MM:SS)</attrdef>
+    <attrdefs>Producer Defined</attrdefs>
+    <attrdomv>
+	<rdom>
+      <rdommin>7/18/2014 11:05:01</rdommin>
+      <rdommax>12/13/2016 14:28:13</rdommax>
+      <attrunit>MATLAB serial date number</attrunit>
+	  </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>co2_ppm</attrlabl>
+    <attrdef>Surface water dissolved carbon dioxide (CO2) in parts per million, measured by a Pro-Oceanus Mini-Pro sensor (measurement range 0-10000 ppm).</attrdef>
+    <attrdefs>Producer Defined</attrdefs>
+    <attrdomv>
+     <edom>
+      <edomv>NaN</edomv>
+      <edomvd>Excluded CO2 measurements while the sensor was out of the water, at the beginning and end of deployments, or during maintenance.</edomvd>
+      <edomvds>Producer defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <rdom>
+      <rdommin>117</rdommin>
+      <rdommax>9940</rdommax>
+      <attrunit>parts per million</attrunit>
+      <attrmres>200</attrmres>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>co2_uatm</attrlabl>
+    <attrdef>Surface water dissolved carbon dioxide (CO2) in microatmospheres, calculated from sensor readings in ppm using the equation: pCO2 (uatm) = pCO2 (ppm) * pressure(mbar)/1013.25. (Atmospheric pressure in mbar at mean sea level = 1013.25. Reference: CO2-Pro CV User's Manual, Revision 3.0.3, April 5, 2016.</attrdef>
+    <attrdefs>Producer Defined</attrdefs>
+    <attrdomv>
+     <edom>
+      <edomv>NaN</edomv>
+      <edomvd>Excluded CO2 measurements while the sensor was out of the water, at the beginning and end of deployments, or during maintenance.</edomvd>
+      <edomvds>Producer defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <rdom>
+      <rdommin>115.701</rdommin>
+      <rdommax>9724.305</rdommax>
+      <attrunit>microatmospheres</attrunit>
+	  <attrmres>200</attrmres>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>tempC</attrlabl>
+    <attrdef>Sensor temperature measured by a Pro-Oceanus Mini-Pro sensor (measurement range 0-40 degrees C)</attrdef>
+    <attrdefs>Producer Defined</attrdefs>
+    <attrdomv>
+     <edom>
+      <edomv>NaN</edomv>
+      <edomvd>Excluded temperature measurements while the sensor was out of the water, at the beginning and end of deployments, or during maintenance. The temperature sensor is housed within the sensor housing, and therefore values are expected to be higher than the surrounding water temperature.</edomvd>
+      <edomvds>Producer defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <rdom>
+      <rdommin>3.95</rdommin>
+      <rdommax>38.02</rdommax>
+      <attrunit>Degrees Celcius</attrunit>
+     </rdom>
+    </attrdomv>
+   </attr>
+   <attr>
+    <attrlabl>pres_mbar</attrlabl>
+    <attrdef>Measurement of total dissolved gas pressure water by a Pro-Oceanus Mini-Pro sensor (measurement range 0-2000 mbar)</attrdef>
+    <attrdefs>Producer Defined</attrdefs>
+    <attrdomv>
+     <edom>
+      <edomv>NaN</edomv>
+      <edomvd>Pressure measurements that were collected while the sensor was put of the water, at the beginning and end of deployments, or during maintenance were excluded.</edomvd>
+      <edomvds>Producer defined</edomvds>
+     </edom>
+    </attrdomv>
+    <attrdomv>
+     <rdom>
+      <rdommin>801</rdommin>
+      <rdommax>1274</rdommax>
+      <attrunit>millibar</attrunit>
+      <attrmres>20</attrmres>
+     </rdom>
+    </attrdomv>
+   </attr>
+  </detailed>
+  <overview>
+   <eaover>The CO2 data are also provided in MATLAB format (SLPCreek_CO2.mat) due to the large size of the dataset. The columns of information are the same in both formats.
+  
+Citations: Standard Methods for the Examination of Water and Wastewater (17th ed). American Public Health Association, Washington, D.C, 1989.
+
+ASTM D7315-07a Standard Test Method for Determination of Turbidity Above 1 Turbidity Unit (TU) in Static Mode, ASTM International, West Conshohocken, PA, 2007, www.astm.org. 
+
+Wagner, R.J., Boulger, R.W., Jr., Oblinger, C.J., and Smith, B.A., 2006, Guidelines and standard procedures for continuous water-quality monitors—Station operation, record computation, and data reporting: U.S. Geological Survey Techniques and Methods 1-D3, 51 p.
+
+Weiss, R.F., 1974. Carbon dioxide in water and seawater: the solubility of a non-ideal gas. Mar. Chem., 2: 203-215.</eaover>
+   <eadetcit>Adrian Mann</eadetcit>
+  </overview>
+ </eainfo>
+ <distinfo>
+  <distrib>
+   <cntinfo>
+    <cntperp>
+     <cntper>ScienceBase</cntper>
+     <cntorg>U.S. Geological Survey - ScienceBase</cntorg>
+    </cntperp>
+    <cntaddr>
+     <addrtype>mailing and physical</addrtype>
+     <address>Denver Federal Center, Building 810, Mail Stop 302</address>
+     <city>Denver</city>
+     <state>CO</state>
+     <postal>80225</postal>
+     <country>US</country>
+    </cntaddr>
+    <cntvoice>1-888-275-8747</cntvoice>
+    <cntemail>sciencebase@usgs.gov</cntemail>
+   </cntinfo>
+  </distrib>
+  <resdesc>This dataset contains sensor data in CSV format (SLPCreekSensorData.csv), a CSV table of correction criteria and maximum allowable limits for data corrections (EXO_QAQC_Table1.csv), and a CSV table of data collection date ranges, instrument type and instrument horizontal and vertical positional information (CollectionDates_Table2.csv). Version 2.0 includes the CO2 sensor data in a comma-separated values format (SLPCreek_CO2.csv) and MATLAB format (SLPCreek_CO2.mat). Additionally, CSDGM metadata describing these tables is available in XML format and a browse graphic of the study site (SLPCreek_browse_graphic.jpg).</resdesc>
+  <distliab>Neither the U.S. Government, the Department of the Interior, nor the USGS, nor any of their employees, contractors, or subcontractors, make any warranty, express or implied, nor assume any legal liability or responsibility for the accuracy, completeness, or usefulness of any information, apparatus, product, or process disclosed, nor represent that its use would not infringe on privately owned rights. The act of distribution shall not constitute any such warranty, and no responsibility is assumed by the USGS in the use of these data or related materials. Any use of trade, product, or firm names is for descriptive purposes only and does not imply endorsement by the U.S. Government.</distliab>
+  <stdorder>
+   <digform>
+    <digtinfo>
+     <formname>Comma-separated values</formname>
+     <formcont>The dataset contains the data in comma-separated values format, as well as supplemental information in two additional CSV files. One dataset also has a MATLAB version of the data. CSDGM metadata in XML format describing all the files is also included.</formcont>
+     <transize>731</transize>
+    </digtinfo>
+    <digtopt>
+     <onlinopt>
+      <computer>
+       <networka>
+        <networkr>https://www.sciencebase.gov/catalog/file/get/5cd475e6e4b062989a9e94e8</networkr>
+        <networkr>https://www.sciencebase.gov/catalog/item/5cd475e6e4b062989a9e94e8</networkr>
+        <networkr>https://doi.org/10.5066/P9STIROQ</networkr>
+       </networka>
+      </computer>
+      <accinstr>The first link downloads all the files on the landing page (which includes a MATLAB formatted file), the second link is to the landing page itself where individual files can be downloaded, and the third link is the DOI link which also points to the landing page of the data.</accinstr>
+     </onlinopt>
+    </digtopt>
+   </digform>
+   <digform>
+    <digtinfo>
+     <formname>MAT</formname>
+     <formvern>MATLAB version 2014a</formvern>
+     <formcont>The CO2 dataset is available in MATLAB format as well as its comma-separated values formatted data. The other dataset is available as comma-separated values as well as supplemental information in two additional CSV files. CSDGM metadata in XML format describing the files is also included.</formcont>
+     <transize>731</transize>
+    </digtinfo>
+    <digtopt>
+     <onlinopt>
+      <computer>
+       <networka>
+        <networkr>https://www.sciencebase.gov/catalog/file/get/5cd475e6e4b062989a9e94e8</networkr>
+        <networkr>https://www.sciencebase.gov/catalog/item/5cd475e6e4b062989a9e94e8</networkr>
+        <networkr>https://doi.org/10.5066/P9STIROQ</networkr>
+       </networka>
+      </computer>
+      <accinstr>Access instructions: The first link downloads all the files on the landing page – including the comma-separated values files. The second link is to the landing page itself where individual files can be downloaded, and the third link is the DOI link which also points to the landing page of the data.</accinstr>
+     </onlinopt>
+    </digtopt>
+   </digform>
+   <fees>none</fees>
+  </stdorder>
+ </distinfo>
+ <metainfo>
+  <metd>20230727</metd>
+  <metc>
+   <cntinfo>
+    <cntperp>
+     <cntper>Adrian G Mann</cntper>
+     <cntorg>Woods Hole Coastal and Marine Science Center</cntorg>
+    </cntperp>
+    <cntpos>Physical Scientist</cntpos>
+    <cntaddr>
+     <addrtype>mailing and physical</addrtype>
+     <address>384 Woods Hole Road</address>
+     <city>Woods Hole</city>
+     <state>MA</state>
+     <postal>02543</postal>
+     <country>United States</country>
+    </cntaddr>
+    <cntvoice>508-548-8700</cntvoice>
+    <cntemail>whsc_data_contact@usgs.gov</cntemail>
+    <cntinst>The metadata contact email address is a generic address in the event the person is no longer with the USGS.</cntinst>
+   </cntinfo>
+  </metc>
+  <metstdn>Content Standard for Digital Geospatial Metadata</metstdn>
+  <metstdv>FGDC-STD-001-1998</metstdv>
+ </metainfo>
+</metadata>

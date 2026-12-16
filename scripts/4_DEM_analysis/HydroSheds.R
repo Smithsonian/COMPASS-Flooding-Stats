@@ -6,7 +6,7 @@ library(sp)
 library(raster)
 
 # Load up master file
-lateral_flux_stations <- read_csv("LateralFluxStations.csv")
+lateral_flux_stations <- read_csv("input_tables/LateralFluxStations.csv")
 
 large_file_path <- "/Volumes/LaCie/COMPASS_hydrology/"
 
@@ -43,7 +43,7 @@ whitebox::wbt_init()
 
 for (i in 1:nrow(lateral_flux_stations_w_buffers_sf)) {
 
-  dem_file_path <- paste0(large_file_path, "HydroPreppedDems/", lateral_flux_stations_w_buffers_sf$site_id[i], "_veg_corrected.tif")
+  dem_file_path <- paste0(large_file_path, "HydroPreppedDems/", lateral_flux_stations_w_buffers_sf$analysis_id[i], "_veg_corrected.tif")
   
   dem <- terra::rast(dem_file_path)
   
@@ -54,7 +54,7 @@ for (i in 1:nrow(lateral_flux_stations_w_buffers_sf)) {
   # 3. Mask values below the threshold
   dem2 <- clamp(dem, threshold_value)
   
-  temp_site <- lateral_flux_stations_w_buffers_sf$subsite_id[i]
+  temp_site <- lateral_flux_stations_w_buffers_sf$analysis_id[i]
   
   # If 
   temp_out_path <- paste0("data/GIS/DEM_analysis/", temp_site)
@@ -112,7 +112,7 @@ for (i in 1:nrow(lateral_flux_stations_w_buffers_sf)) {
   #   addRasterImage(dem, colors = pal, opacity = 0.8) %>%
   #   addRasterImage(streams, colors = "blue", opacity = 0.8) %>%
   #   addCircleMarkers(color = "black", lat = pp@coords[,"y"], lng = pp@coords[,"x"])
-  
+
   wbt_watershed(d8_pntr = paste0(temp_out_path, "/", temp_site, "_pointer.tif"),
                 pour_pts =  paste0(temp_out_path, "/", temp_site, "_flume_snapped.shp"),
                 output = paste0(temp_out_path, "/", temp_site, "_flume_watershed.tif"))

@@ -3,14 +3,15 @@ library(sf)
 library(stringr)
 library(sfnetworks)
 library(terra)
+library(leaflet)
 
 large_file_path <- "/Volumes/LaCie/COMPASS_hydrology/"
 
 # Load up master file
-lateral_flux_stations <- read_csv("LateralFluxStations.csv") %>% 
-  group_by( group_by(across(c(-subsite_id, latitude, longitude)))) %>% 
-  summarise(longitude=mean(longitude), latitude=mean(latitude))
-  
+lateral_flux_stations <- read_csv("input_tables/LateralFluxStations.csv")
+  # group_by( group_by(across(c(-subsite_id, latitude, longitude)))) %>% 
+  # summarise(longitude=mean(longitude), latitude=mean(latitude))
+  # 
 
 # pour_points <- read_sf("/Volumes/LaCie/COMPASS_hydrology/TidalCreeks/SiteLevelPourPoints.shp")
 
@@ -42,14 +43,14 @@ lateral_flux_stations_w_buffers_sf <- lateral_flux_stations_w_buffers %>%
 
 for (i in 1:nrow(lateral_flux_stations_w_buffers_sf)) {
   
-  out_file_path <- paste0(large_file_path, "HydroPreppedDems/", lateral_flux_stations_w_buffers_sf$site_id[i], "_veg_corrected.tif")
+  out_file_path <- paste0(large_file_path, "HydroPreppedDems/", lateral_flux_stations_w_buffers_sf$analysis_id[i], "_veg_corrected.tif")
   
   if (file.exists(out_file_path)) {
-    print(paste0(lateral_flux_stations_w_buffers_sf$site_id[i], " done."))
+    print(paste0(lateral_flux_stations_w_buffers_sf$analysis_id[i], " done."))
     next
   } else {
     
-    print(paste0("analysing ", lateral_flux_stations_w_buffers_sf$site_id[i], " ..."))
+    print(paste0("analysing ", lateral_flux_stations_w_buffers_sf$analysis_id[i], " ..."))
     
   }
   
@@ -166,7 +167,12 @@ for (i in 1:nrow(lateral_flux_stations_w_buffers_sf)) {
   nwi_path <- paste0(large_file_path, "nwi/", lateral_flux_stations_w_buffers_sf$NWI[i])
   state_name <- substr(rev(str_split(nwi_path, "\\/")[[1]])[1], start = 1, stop = 2)
   layer_name <- paste0(state_name, "_Wetlands")
-  temp_nwi <- read_sf(nwi_path, layer = layer_name) %>% 
+  
+  nwi_temp_bbox <- temp_bbox %>% st_transform(crs = "EPSG:5070")
+  
+  temp_nwi <- read_sf(nwi_path, layer = layer_name,
+                      wkt_filter = st_as_text(st_as_sfc(nwi_temp_bbox)) 
+                      ) %>% 
     st_make_valid() %>% 
     st_transform(crs = temp_crs)
   
@@ -194,6 +200,27 @@ for (i in 1:nrow(lateral_flux_stations_w_buffers_sf)) {
     filter(WETLAND_TYPE %in% c("Estuarine and Marine Deepwater",
                                "Estuarine and Marine Wetland"))
   
+  # Burn in stream
+  if (!is.na(lateral_flux_stations_w_buffers_sf$TidalCreeks[i])) { 
+    print(" ... burning in tidal creeks")
+    
+    creeks_path <- paste0(large_file_path, "TidalCreeks/", lateral_flux_stations_w_buffers_sf$TidalCreeks[i])
+    
+    creeks_sf <- read_sf(creeks_path) %>% 
+      mutate(dummy_int = 1) %>% 
+      st_transform(crs = temp_crs) # project
+    
+    creek_rast <- rasterize(x = creeks_sf, y = temp_rast_clip,
+                                   field = "dummy_int",
+                                   background = 0,
+                                   fun = "max")
+    
+    
+    # Dig marked tidal creeks down one extra meter
+    temp_rast_clip[creek_rast == 1] <- (temp_rast_clip-1)
+    
+  }
+
   # If obstructions are present
   if (!is.na(lateral_flux_stations_w_buffers_sf$Obstructions[i])) {
     print(" ... removing obstructions")
@@ -212,6 +239,35 @@ for (i in 1:nrow(lateral_flux_stations_w_buffers_sf)) {
     
     # Replace overlapping values with -99
     temp_rast_clip[obstructions_rast == 1] <- -99
+    
+  }
+  
+  # If holes are present
+  if (!is.na(lateral_flux_stations_w_buffers_sf$Holes[i])) {
+    print(" ... plugging holes")
+    # load file, 
+    holes_path <- paste0(large_file_path, "holes/", lateral_flux_stations_w_buffers_sf$Holes[i])
+    holes_sf <- read_sf(holes_path) %>% 
+      mutate(dummy_int = 1) %>% 
+      st_transform(crs = temp_crs) # project
+    
+    # Extract maximum raster value per polygon
+    max_values <- terra::extract(
+      temp_rast_clip,
+      vect(holes_sf),
+      fun = max,
+      na.rm = TRUE
+    )
+    
+    # Raseterize
+    holes_rast <- rasterize(x = holes_sf, y = temp_rast_clip,
+                                   field = "dummy_int",
+                                   background = 0,
+                                   fun = "max")
+    
+    
+    # Replace overlapping values with -99
+    temp_rast_clip[holes_rast == 1] <- max_values$Layer_1[1]
     
   }
   
@@ -266,7 +322,7 @@ for (i in 1:nrow(lateral_flux_stations_w_buffers_sf)) {
   writeRaster(mosaiced_output, 
               filename = out_file_path,
               overwrite = T)
-  print(paste0(lateral_flux_stations_w_buffers_sf$site_id[i], " done."))
+  print(paste0(lateral_flux_stations_w_buffers_sf$analysis_id[i], " done."))
   
   
 }

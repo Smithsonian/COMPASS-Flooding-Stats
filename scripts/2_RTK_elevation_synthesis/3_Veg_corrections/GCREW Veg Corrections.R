@@ -11,7 +11,7 @@ dem_list <- list.files("/Volumes/LaCie/COMPASS_hydrology/dem",
 
 # naip_list <- list.files("data/GIS/NAIP/", recursive = T, full.names = T) 
 
-error_points <- read_csv("elevation_errors_rtk.csv") %>% 
+error_points <- read_csv("output/NASA/tabs/elevation_errors_rtk.csv") %>% 
   filter(site_id == "GCW")
 
 md_dem <- rast(dem_list[19])
@@ -71,6 +71,9 @@ bwal_rast <- rasterize(x = bwalk_shape, y = md_dem2,
 correction_map_fill <- focal(correction_map, w = 3, fun = "median", na.rm = TRUE)
 correction_map[!is.na(bwal_rast)] <- correction_map_fill[!is.na(bwal_rast)]
 correction_map[is.na(correction_map)] <- 0
+
+library(leaflet)
+
 # Subtract
 pal <- colorNumeric(rev(c("#0C2C84", "#41B6C4", "#FFFFCC")), values(correction_map),
   na.color = "transparent")

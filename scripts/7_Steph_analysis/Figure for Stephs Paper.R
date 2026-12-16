@@ -9,10 +9,11 @@ library(maptiles)
 # Site ID 
 
 # Create a 
-lateral_flux_stations <- read_csv("LateralFluxStations.csv")
+lateral_flux_stations <- read_csv("input_tables/LateralFluxStations.csv")
 
-output_table <- read_csv("empirical_flood_heights_vs_areas.csv") %>% 
-  filter(site_id %in% c("GCREW", "GoodwinIsland", "SweetHall")) %>% 
+output_table <- read_csv("output/NASA/tabs/empirical_flood_heights_vs_areas.csv") %>% 
+  filter(site_id %in% c("GCREW", "GoodwinIsland", "SweetHall"),
+         !grepl("_alt", analysis_id)) %>% 
   mutate(site_id = recode(site_id, "GCREW" = "GCW", 
                           "GoodwinIsland" = "GWI",
                           "SweetHall" = "SWH"
@@ -25,7 +26,11 @@ output_table <- read_csv("empirical_flood_heights_vs_areas.csv") %>%
   site_id = factor(site_id, levels = c("Oligohaline", "Mesohaline", "Polyhaline")))
 
 
-datum_vis <- read_csv("datums_output.csv") %>% 
+datum_vis <- read_csv("output/NASA/tabs/datums_output.csv") %>% 
+  mutate(Datum = recode(Datum, "HHA" =  "HAT",
+                        "HHS" = "MHHWS", 
+                        "HH" = "MHHW", 
+                        "LH"= "MLHW")) %>% 
   filter(Datum %in% c("HOT", "HAT", "MHHWS", "MHHW", "MLHW")) %>% 
   filter(site_id %in% c("GCREW", "GoodwinIsland", "SweetHall")) %>% 
   mutate(Datum = factor(Datum, levels = c("HOT", "HAT", "MHHWS", "MHHW", "MLHW"))) %>% 

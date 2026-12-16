@@ -176,8 +176,8 @@ summary(all_points_together$elevation_DEM)
 
 library(plotly)
 
-write_csv(all_points_together, "elevation_errors_rtk.csv")
-all_points_together <- read_csv("elevation_errors_rtk.csv")
+write_csv(all_points_together, "output/NASA/tabs/elevation_errors_rtk.csv")
+all_points_together <- read_csv("output/NASA/tabs/elevation_errors_rtk.csv")
 
 
 data_exploration <- ggplot(all_points_together, aes(x = elevation_navd88_geoid12b,

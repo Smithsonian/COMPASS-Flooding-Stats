@@ -1,0 +1,8 @@
+cover,site,median_ndvi,min_ndvi,max_ndvi,rank,next_cover,next_max,threshold,gap,overlap,min_threshold
+marsh,Barataria,-0.15,-0.17,-0.01,1,water,-0.58,-0.375,0.4099999999999999,FALSE,-0.375
+mudflat,EdenLanding,-0.09,-0.25,-0.06,2,water,-0.42,-0.33499999999999996,0.16999999999999998,FALSE,-0.33499999999999996
+marsh,GCREW,0.23,0.21,0.29,1,water,-0.31,-0.05,0.52,FALSE,-0.05
+marsh,GoodwinIsland,-0.19,-0.24,-0.07,1,water,-0.36,-0.3,0.12,FALSE,-0.3
+marsh,RushRanch,0.02,-0.03,0.2,1,water,-0.36,-0.195,0.32999999999999996,FALSE,-0.195
+marsh,SageLotPond,-0.06,-0.09,0.07,1,water,-0.55,-0.32,0.4600000000000001,FALSE,-0.32
+marsh,SweetHall,0.3,-0.08,0.39,1,water,-0.31,-0.195,0.22999999999999998,FALSE,-0.195
